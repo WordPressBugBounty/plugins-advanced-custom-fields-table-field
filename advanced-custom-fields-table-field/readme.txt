@@ -2,8 +2,8 @@
 Contributors: jonua
 Tags: acf, table, scf, advanced custom fields, secure custom fields
 Requires at least: 5.3
-Tested up to: 7.1.2
-Stable tag: 1.5.4
+Tested up to: 7.2
+Stable tag: 1.5.5
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -527,8 +527,6 @@ There is also a <a href="https://www.acf-table-field.com?src=wp" rel="noopener">
 
 The Pro plugin offers a highly configurable and flexible table interface.
 
-**Black Week 2026: Get 50% off Table Field Pro from November 23rd to November 29th.**
-
 The Pro plugin can run alongside the free version, allowing you to convert existing fields from the Table field type to Table Pro whenever needed.
 
 <a href="https://www.acf-table-field.com?src=wp" rel="noopener">to the plugin website</a>
@@ -539,6 +537,9 @@ The Pro plugin can run alongside the free version, allowing you to convert exist
 
 
 == Changelog ==
+
+= 1.5.5 =
+* Updates vendor DOMPurify to version 3.5.1
 
 = 1.5.4 =
 * Updates vendor DOMPurify to version 3.5.0
