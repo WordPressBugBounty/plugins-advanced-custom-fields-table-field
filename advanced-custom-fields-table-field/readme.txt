@@ -3,7 +3,7 @@ Contributors: jonua
 Tags: acf, table, scf, advanced custom fields, secure custom fields
 Requires at least: 5.3
 Tested up to: 7.2
-Stable tag: 1.5.5
+Stable tag: 1.5.6
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -537,6 +537,9 @@ The Pro plugin can run alongside the free version, allowing you to convert exist
 
 
 == Changelog ==
+
+= 1.5.6 =
+* Updates vendor DOMPurify to version 3.5.2
 
 = 1.5.5 =
 * Updates vendor DOMPurify to version 3.5.1
